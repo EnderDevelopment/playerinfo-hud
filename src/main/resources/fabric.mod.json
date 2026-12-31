@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "moneykarty",
+  "version": "1.0.0",
+  "name": "MoneyKarty",
+  "description": "Press J while looking at a player to show a rotating player card with their skin, username, stats and the server logo on the back. Press K to download the skin.",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.moneykarty.client.MoneyKartyClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
